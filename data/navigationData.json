@@ -1,0 +1,120 @@
+{
+  "menuItems": [
+    {
+      "id": "about",
+      "label": "About",
+      "type": "dropdown",
+      "items": [
+        { "label": "Company Overview", "href": "/about#overview" },
+        { "label": "Why Coreway", "href": "/about#why-coreway" },
+        { "label": "Our Team", "href": "/about#team" },
+        { "label": "Careers", "href": "/careers" }
+      ]
+    },
+    {
+      "id": "solutions",
+      "label": "Solutions",
+      "type": "mega",
+      "columns": [
+        {
+          "title": "Digital Solutions",
+          "items": [
+            { "label": "Digital Commerce Transformation", "href": "/solution/digital-commerce-transformation", "icon": "shopping-cart" },
+            { "label": "Product Development for Startups", "href": "/solution/product-development-forstartups", "icon": "rocket" },
+            { "label": "AI-Powered Application Platforms", "href": "/solution/ai-applications", "icon": "brain" }
+          ]
+        },
+        {
+          "title": "Development & Integration",
+          "items": [
+            { "label": "IoT Application Development", "href": "/solution/iot-development", "icon": "wifi" },
+            { "label": "SaaS Infrastructure & DevOps", "href": "/solution/saas-infrastructure", "icon": "cloud" },
+            { "label": "Business Workflow Automation", "href": "/solution/business-workflow-automation", "icon": "zap" }
+          ]
+        },
+        {
+          "title": "AI & Consulting",
+          "items": [
+            { "label": "AI Consulting", "href": "/solution/ai-consulting", "icon": "lightbulb" },
+            { "label": "AI Integration Services", "href": "/solution/ai-integration", "icon": "plug" },
+            { "label": "Replatforming & Migration", "href": "/solution/replatforming", "icon": "refresh-cw" }
+          ]
+        },
+        {
+          "title": "Infrastructure & Security",
+          "items": [
+            { "label": "Custom API & Systems Integration", "href": "/solution/api-integration", "icon": "code" },
+            { "label": "Infrastructure Security Using AI", "href": "/solution/infrastructure-security", "icon": "shield" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-data",
+      "label": "AI & Data Engineering",
+      "type": "dropdown",
+      "items": [
+        { "label": "Dataset Management & Delivery Systems", "href": "/ai-data/dataset-management" },
+        { "label": "AWS S3 Architecture & Cost Optimization", "href": "/ai-data/aws-optimization" },
+        { "label": "Metadata Extraction using GPT / Vision AI", "href": "/ai-data/metadata-extraction" },
+        { "label": "Automation via GPT, APIs, and Workflow Tools", "href": "/ai-data/automation" },
+        { "label": "Custom Data Dashboards & Access Portals", "href": "/ai-data/dashboards" },
+        { "label": "Secure Infrastructure Automation", "href": "/ai-data/secure-automation" }
+      ]
+    },
+    {
+      "id": "industries",
+      "label": "Industries",
+      "type": "dropdown",
+      "items": [
+        { "label": "eCommerce & Virtual Product Stores", "href": "/industries/ecommerce" },
+        { "label": "Automotive", "href": "/industries/automotive" },
+        { "label": "Manufacturing & Industrial IoT", "href": "/industries/manufacturing" },
+        { "label": "Food & Beverage", "href": "/industries/food-beverage" },
+        { "label": "Furniture & Home Decor", "href": "/industries/furniture" },
+        { "label": "Fashion & Apparel", "href": "/industries/fashion" },
+        { "label": "Pharmaceuticals & Healthcare", "href": "/industries/healthcare" }
+      ]
+    },
+    {
+      "id": "technologies",
+      "label": "Technologies",
+      "type": "mega",
+      "columns": [
+        {
+          "title": "Frontend & Backend",
+          "items": [
+            { "label": "React.js", "href": "/technologies/react", "icon": "code" },
+            { "label": "Node.js", "href": "/technologies/nodejs", "icon": "server" },
+            { "label": "Python (Flask, FastAPI)", "href": "/technologies/python", "icon": "code-2" },
+            { "label": "Laravel / PHP", "href": "/technologies/laravel", "icon": "box" }
+          ]
+        },
+        {
+          "title": "Databases & Storage",
+          "items": [
+            { "label": "PostgreSQL / MongoDB", "href": "/technologies/databases", "icon": "database" },
+            { "label": "AWS / Wasabi / MinIO / Cloudflare R2", "href": "/technologies/cloud-storage", "icon": "hard-drive" }
+          ]
+        },
+        {
+          "title": "IoT & Security",
+          "items": [
+            { "label": "MQTT / IoT Protocols / WebSockets", "href": "/technologies/iot", "icon": "radio" },
+            { "label": "Fail2Ban / UFW / CrowdSec", "href": "/technologies/security", "icon": "shield-check" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "label": "Portfolio",
+      "type": "dropdown",
+      "items": [
+        { "label": "Case Studies", "href": "/portfolio/case-studies" },
+        { "label": "Project Snapshots", "href": "/portfolio/projects" },
+        { "label": "Testimonials", "href": "/testimonials" }
+      ]
+    }
+  ]
+}
